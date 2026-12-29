@@ -1,0 +1,7 @@
+import DocsShell from '../components/DocsShell';
+
+export const metadata = { title: 'Contact support', description: 'Find the right next step for ChatB support.', alternates: { canonical: '/contact/' } };
+
+export default function ContactPage() {
+  return <DocsShell><div className="breadcrumb">Product guide <span>/</span> Contact support</div><div className="title-row"><div><p className="kicker">WE ARE HERE TO HELP</p><h1 id="overview">Contact support</h1></div></div><p className="lede">If you need help with a ChatB workflow, start with the most relevant product guide in the left menu and include the page URL when you contact your support team.</p><section id="next-steps"><h2>Before you reach out</h2><p>A little context helps your team get to the right answer faster.</p><div className="steps"><div className="step"><span className="step-number">01</span><div><h3>Choose the product area</h3><p>Open the guide that matches your question, such as Ecommerce, HR & Payroll, CRM, or an API.</p></div></div><div className="step"><span className="step-number">02</span><div><h3>Copy the page URL</h3><p>Share the exact page you were viewing so support can follow the same path.</p></div></div><div className="step"><span className="step-number">03</span><div><h3>Describe the next step</h3><p>Tell us what you expected to happen and where you got stuck.</p></div></div></div></section></DocsShell>;
+}
